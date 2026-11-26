@@ -31,19 +31,14 @@
       "cover": "https://img.tipsy.chat/character/watermark/1754902539978876341_1782555170248555127_a5a57865e7090f4c.jpg",
       "bots": [
         {
-          "id": "spendingsummerwithmystepbrother",
+          "id": "spendingsummerwithajerkstepbrother",
           "aliases": [
-            "spendingsummerwithajerkstepbrother",
             "spendingsummerwithjerkstepbro",
             "spendingsummerwithmyjerkstepbrother",
+            "spendingsummerwithmystepbrother",
             "spendingsummerwithstepbro"
           ],
           "links": [
-            {
-              "name": "Tipsy",
-              "slug": "tipsy",
-              "url": "https://tipsy.chat/chat/1782555603940313130"
-            },
             {
               "name": "Crushon",
               "slug": "crushon",
@@ -60,6 +55,11 @@
               "url": "https://saucepan.ai/c/199a340a-593b-4098-bd1c-1929dd0cb6ba"
             },
             {
+              "name": "WoozyChat",
+              "slug": "woozychat",
+              "url": "https://woozy.chat/characters/8f5ed5ac-80d3-469b-9910-2b1adf9381e8"
+            },
+            {
               "name": "LinkinLove",
               "slug": "linkinlove",
               "url": "https://linkin.love/character/6502985601"
@@ -67,16 +67,11 @@
           ]
         },
         {
-          "id": "derekyourgymratstepbrother",
+          "id": "derekyourgymratstepbro",
           "aliases": [
-            "derekyourgymratstepbro"
+            "derekyourgymratstepbrother"
           ],
           "links": [
-            {
-              "name": "Tipsy",
-              "slug": "tipsy",
-              "url": "https://tipsy.chat/chat/1765729982204054850"
-            },
             {
               "name": "Crushon",
               "slug": "crushon",
@@ -96,19 +91,11 @@
         },
         {
           "id": "bulliedbystepbrother",
-          "aliases": [
-            "bulliedbyyourstepbrother"
-          ],
           "links": [
             {
               "name": "Crushon",
               "slug": "crushon",
               "url": "https://crushon.ai/character/61bd0006-6d82-4d9a-b3d7-1c40aadf50e2/details"
-            },
-            {
-              "name": "Tipsy",
-              "slug": "tipsy",
-              "url": "https://tipsy.chat/chat/1781871359893901847"
             },
             {
               "name": "Saucepan",
@@ -192,11 +179,6 @@
         {
           "id": "kappasigmachijaxdalton",
           "links": [
-            {
-              "name": "Tipsy",
-              "slug": "tipsy",
-              "url": "https://tipsy.chat/chat/1773820958496337842"
-            },
             {
               "name": "Crushon",
               "slug": "crushon",
@@ -647,7 +629,8 @@
           "id": "webbrattamer",
           "aliases": [
             "webbrattamervenomviceseries",
-            "web"
+            "web",
+            "webbrattamervenomvice"
           ],
           "links": [
             {
@@ -661,19 +644,24 @@
               "url": "https://tipsy.chat/chat/1755509647689395137"
             },
             {
-              "name": "LinkinLove",
-              "slug": "linkinlove",
-              "url": "https://linkin.love/character/6155638031"
-            },
-            {
               "name": "CraveU",
               "slug": "craveu",
               "url": "https://craveu.ai/character/𝐖𝐄𝐁-𝐁𝐫𝐚𝐭-𝐓𝐚𝐦𝐞𝐫-venom-vice-series-FVCw37cZ"
             },
             {
+              "name": "LinkinLove",
+              "slug": "linkinlove",
+              "url": "https://linkin.love/character/6155638031"
+            },
+            {
               "name": "Saucepan",
               "slug": "saucepan",
               "url": "https://saucepan.ai/c/79a9ae1b-5c4d-430d-995f-f854e2be760e"
+            },
+            {
+              "name": "WoozyChat",
+              "slug": "woozychat",
+              "url": "https://woozy.chat/characters/f6f4c430-b8d9-4475-a2e5-bd581f33c391"
             }
           ]
         }
@@ -745,11 +733,6 @@
         {
           "id": "aobaheightshinotaigaave",
           "links": [
-            {
-              "name": "Tipsy",
-              "slug": "tipsy",
-              "url": "https://tipsy.chat/chat/1784772247404744966"
-            },
             {
               "name": "Crushon",
               "slug": "crushon",
